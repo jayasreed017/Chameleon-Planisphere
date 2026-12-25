@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G1571: Chameleon Planisphere</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Chameleon Planisphere <small>G1571</small></h1><p id="hud"></p></header>
+<main>
+  <canvas id="game" width="800" height="800" aria-label="Planisphere and celestial nodes"></canvas>
+  <aside>
+    <h2>Objective</h2><p id="goal"></p><p id="msg" role="status"></p>
+    <div id="pad">
+      <button data-k="a">⟲ Rotate (A)</button><button data-k="d">⟳ Rotate (D)</button>
+      <button data-k="w">Pigment + (W)</button><button data-k="s">Pigment − (S)</button>
+      <button data-k=" ">Confirm / Portal (Space)</button>
+      <button data-k="escape">Pause / Resume</button><button data-k="r">Restart</button>
+    </div>
+    <p>Click a node to select it, click again to shift it forward, right-click to shift back. Drag one node onto another to swap their pigments.</p>
+  </aside>
+</main>
+<div id="overlay"><div class="card"><h2 id="title"></h2><p id="text"></p><button id="go"></button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
